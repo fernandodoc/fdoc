@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fernandodoc — A volta completa</title>
+<meta name="description" content="Sites, marketing digital, audiovisual e treinamentos. Não aceitamos a média. fernandodoc — tudo em um só lugar.">
+<meta name="theme-color" content="#211f1c">
+<meta property="og:title" content="fernandodoc — A volta completa">
+<meta property="og:description" content="Sites, marketing digital, audiovisual e treinamentos. Não aceitamos a média.">
+<link rel="icon" href="assets/fernandodoc-logos/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/fernandodoc-logos/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/fernandodoc-logos/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="loader__ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" /></svg>
+  <div class="loader__count"><span id="loaderNum">000</span><sup>°</sup></div>
+  <div class="loader__note">calibrando a órbita</div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel"></span></div>
+
+<!-- HEADER -->
+<header class="hdr" id="hdr">
+  <a href="#top" class="hdr__brand" data-cursor="topo">
+    <img src="assets/fernandodoc-logos/fernandodoc-horizontal-mono-bege.svg" alt="fernandodoc" width="190" height="36">
+  </a>
+  <nav class="hdr__nav" aria-label="Principal">
+    <a href="#q1" data-deg="0">Sites</a>
+    <a href="#q2" data-deg="90">Marketing</a>
+    <a href="#q3" data-deg="180">Audiovisual</a>
+    <a href="#q4" data-deg="270">Treinamentos</a>
+  </nav>
+  <a href="#contato" class="hdr__cta magnetic" data-cursor="bora">Começar a volta</a>
+  <button class="hdr__burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav>
+    <a href="#q1"><small>000°</small>Sites</a>
+    <a href="#q2"><small>090°</small>Marketing</a>
+    <a href="#q3"><small>180°</small>Audiovisual</a>
+    <a href="#q4"><small>270°</small>Treinamentos</a>
+    <a href="#orbita"><small>—</small>Planos</a>
+    <a href="#contato"><small>360°</small>Contato</a>
+  </nav>
+</div>
+
+<!-- COMPASS (scroll progress in degrees) -->
+<div class="compass" id="compass" aria-hidden="true">
+  <svg viewBox="0 0 100 100">
+    <circle class="compass__track" cx="50" cy="50" r="44"/>
+    <circle class="compass__fill" id="compassFill" cx="50" cy="50" r="44"/>
+    <g id="compassNeedle"><line x1="50" y1="50" x2="50" y2="12"/><circle cx="50" cy="12" r="3"/></g>
+  </svg>
+  <span id="compassDeg">000°</span>
+</div>
+
+<main id="top">
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <canvas class="hero__sun" id="sun" aria-hidden="true"></canvas>
+
+  <div class="hero__meta mono">
+    <span>fd_ — Vol. 360</span>
+    <span id="clock">BRT 00:00:00</span>
+  </div>
+
+  <h1 class="hero__title" aria-label="Não aceitamos a média.">
+    <span class="line"><span class="w">Não</span> <span class="w serif">aceitamos</span></span>
+    <span class="line line--indent"><span class="w">a</span> <span class="w strike" id="media">média<svg viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M4 38 C 90 20, 190 52, 396 18"/></svg></span><span class="w dot" aria-hidden="true">_</span></span>
+  </h1>
+
+  <div class="hero__ring" aria-hidden="true">
+    <svg viewBox="0 0 300 300">
+      <defs><path id="circ" d="M150,150 m-120,0 a120,120 0 1,1 240,0 a120,120 0 1,1 -240,0"/></defs>
+      <text><textPath href="#circ">SITES ✦ MARKETING DIGITAL ✦ AUDIOVISUAL ✦ TREINAMENTOS ✦ TUDO EM UM SÓ LUGAR ✦ </textPath></text>
+    </svg>
+    <img src="assets/fernandodoc-logos/fernandodoc-simbolo-jade.svg" alt="">
+  </div>
+
+  <div class="hero__foot">
+    <p class="hero__lede">Sites, marketing, audiovisual e treinamentos para quem está <em>começando do zero</em> — ou escalando o que já tem. Uma única equipe. A volta completa.</p>
+    <a href="#manifesto" class="hero__scroll mono" data-cursor="role">role pra girar ↓</a>
+  </div>
+</section>
+
+<!-- ========== MANIFESTO ========== -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto__label mono">[ manifesto ]</div>
+  <p class="manifesto__text" id="manifestoText">Traduzir números, simplificar processos, colocar empresas no mercado digital e aumentar o lucro de quem confia na gente. Criatividade não é enfeite: é pauta diária. Não inventamos a roda — fazemos ela girar mais rápido.</p>
+  <div class="manifesto__sig">
+    <span class="mono">— fernandodoc</span>
+  </div>
+</section>
+
+<!-- ========== EQUATION ========== -->
+<section class="eq" id="eq" aria-label="Vender mais para mais clientes, repetidas vezes. É isso.">
+  <div class="eq__sticky">
+    <div class="eq__row" id="eqRow">
+      <span class="eq__t">vender</span>
+      <span class="eq__op">+</span>
+      <span class="eq__t serif">p/</span>
+      <span class="eq__op">+</span>
+      <span class="eq__t">clientes</span>
+      <span class="eq__op">×</span>
+      <span class="eq__t serif">repetir</span>
+      <span class="eq__op">=</span>
+      <span class="eq__t eq__res">é isso.</span>
+    </div>
+    <p class="eq__note mono">A fórmula inteira do marketing. O resto é execução.</p>
+  </div>
+</section>
+
+<!-- ========== QUADRANTS ========== -->
+<section class="quads" id="quads">
+  <header class="quads__head">
+    <h2 class="display">Quatro quadrantes.<br><span class="serif">Uma órbita.</span></h2>
+    <p>Cada serviço é um quarto de volta. Sozinhos, resolvem. Juntos, fecham o círculo.</p>
+  </header>
+
+  <!-- Q1 SITES -->
+  <article class="quad" id="q1" data-deg="0" data-art="grid">
+    <div class="quad__deg mono"><span>000°</span><span>→ 090°</span></div>
+    <div class="quad__plate"><canvas data-plate="grid"></canvas><span class="quad__plate-cap mono">fig. 01 — malha responsiva, gerada em tempo real</span></div>
+    <div class="quad__body">
+      <h3 class="quad__title">Sites<span class="serif">que trabalham</span></h3>
+      <p class="quad__lede">Criamos oportunidades na internet e construímos negócios digitais. Faça chuva ou faça sol.</p>
+      <ul class="quad__list">
+        <li><b>Sob medida</b> Páginas desenhadas para o seu negócio, não adaptadas de um tema.</li>
+        <li><b>Performance &amp; SEO</b> Indexação, rastreamento e posicionamento — relevância, usabilidade e contexto.</li>
+        <li><b>WordPress</b> Gerencie seu conteúdo sem depender de ninguém. <i>Code is poetry.</i></li>
+        <li><b>Regras novas do jogo</b> Segurança, acessibilidade, responsividade e LGPD.</li>
+        <li><b>B2B</b> Planos exclusivos para agências — sua agência não precisa ficar refém de ninguém.</li>
+      </ul>
+      <div class="quad__chips">
+        <a href="#contato" data-intent="Já tenho um site" class="chip">Já tenho um site →</a>
+        <a href="#contato" data-intent="Não tenho um site" class="chip">Não tenho um site →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- Q2 MARKETING -->
+  <article class="quad quad--flip" id="q2" data-deg="90" data-art="data">
+    <div class="quad__deg mono"><span>090°</span><span>→ 180°</span></div>
+    <div class="quad__plate"><canvas data-plate="data"></canvas><span class="quad__plate-cap mono">fig. 02 — 1.440 sinais, um padrão</span></div>
+    <div class="quad__body">
+      <h3 class="quad__title">Marketing<span class="serif">com ciência</span></h3>
+      <p class="quad__lede">Você não precisa de um guru digital. Precisa de resultado, cliente, lucro e consistência.</p>
+      <p class="quad__p">Inteligência de mercado, ciência de dados e automação. Decisões guiadas por indicadores e retorno sobre investimento — sem ignorar a realidade da sua empresa. Não espere o faturamento cair para investir.</p>
+      <ul class="quad__tags">
+        <li>SEO &amp; otimização</li><li>Tráfego pago</li><li>Geração de leads</li><li>Gestão de campanhas</li><li>Integrações &amp; omnichannel</li><li>Automação</li><li>Google 360° Street View</li><li>Copywriting &amp; storytelling</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- Q3 AUDIOVISUAL -->
+  <article class="quad" id="q3" data-deg="180" data-art="iris">
+    <div class="quad__deg mono"><span>180°</span><span>→ 270°</span></div>
+    <div class="quad__plate"><canvas data-plate="iris"></canvas><span class="quad__plate-cap mono">fig. 03 — diafragma f/1.4 → f/16 (passe o mouse)</span></div>
+    <div class="quad__body">
+      <h3 class="quad__title">Audiovisual<span class="serif">que sente</span></h3>
+      <p class="quad__lede">Contamos histórias e apontamos sentidos para os seus motivos.</p>
+      <p class="quad__p">Áudio, vídeo e fotografia, de forma cocriativa, para despertar o que existe de afeto na sua audiência. Traduzimos ideias, emoções e sentidos — e convertemos tudo isso em venda.</p>
+      <ul class="quad__tags">
+        <li>Vídeo institucional</li><li>Vídeo marketing</li><li>Vídeo case</li><li>Manifesto</li><li>Comunicação interna</li><li>Foto corporativa</li><li>Imagens aéreas</li><li>Cor, legenda &amp; efeitos</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- Q4 TREINAMENTOS -->
+  <article class="quad quad--flip" id="q4" data-deg="270" data-art="board">
+    <div class="quad__deg mono"><span>270°</span><span>→ 360°</span></div>
+    <div class="quad__plate"><canvas data-plate="board"></canvas><span class="quad__plate-cap mono">fig. 04 — a jogada que ninguém previu</span></div>
+    <div class="quad__body">
+      <h3 class="quad__title">Treinamentos<span class="serif">que viram a chave</span></h3>
+      <p class="quad__lede">A melhor resposta para a crise é a excelência.</p>
+      <p class="quad__p">Cursos, treinamentos e workshops em vendas, marketing digital e audiovisual. Ensinamos a prática da excelência para o seu negócio decolar.</p>
+    </div>
+  </article>
+
+  <!-- Courses -->
+  <div class="courses" id="courses">
+    <button class="course" data-cursor="virar">
+      <span class="course__n mono">01</span>
+      <span class="course__front"><b>Diálogo</b><i class="serif">Evite salas de guerra</i></span>
+      <span class="course__back">Use o poder do diálogo para influenciar o desempenho da equipe.</span>
+    </button>
+    <button class="course" data-cursor="virar">
+      <span class="course__n mono">02</span>
+      <span class="course__front"><b>O cliente disse não</b><i class="serif">E agora?</i></span>
+      <span class="course__back">Como superar objeções, evitar a negação e encarar decepções.</span>
+    </button>
+    <button class="course" data-cursor="virar">
+      <span class="course__n mono">03</span>
+      <span class="course__front"><b>Turning point</b><i class="serif">Virando a chave</i></span>
+      <span class="course__back">Excelência no atendimento, prospecção de novos clientes, influência e persuasão em vendas.</span>
+    </button>
+    <button class="course" data-cursor="virar">
+      <span class="course__n mono">04</span>
+      <span class="course__front"><b>Inteligência emocional</b><i class="serif">A chave dos vendedores</i></span>
+      <span class="course__back">Use seu quociente emocional para vender com inteligência e domine a psicologia da venda.</span>
+    </button>
+  </div>
+</section>
+
+<!-- ========== DIFERENCIAIS (index list w/ hover) ========== -->
+<section class="diff" id="diff">
+  <div class="diff__label mono">[ por que nós ]</div>
+  <ol class="diff__list" id="diffList">
+    <li data-cursor="ler"><span class="mono">i.</span><h3>Resultados</h3><p>Orientação para resultados positivos, mensuráveis e atingíveis. Dados e indicadores sustentam cada decisão.</p></li>
+    <li data-cursor="ler"><span class="mono">ii.</span><h3>Especialistas</h3><p>Expertise, compromisso e metodologias ágeis em cada projeto — mais produtividade, entrega melhor.</p></li>
+    <li data-cursor="ler"><span class="mono">iii.</span><h3>Gente</h3><p>Não abrimos mão do contato humano. Excelência no atendimento é pilar da nossa cultura.</p></li>
+    <li data-cursor="ler"><span class="mono">iv.</span><h3>All-in-one</h3><p>A solução para pequenas e médias empresas: todo o catálogo num plano só.</p></li>
+    <li data-cursor="ler"><span class="mono">v.</span><h3>Benefícios</h3><p>Treinamento para gerenciar o site, mídia kit, suporte presencial, manutenção e bonificação.</p></li>
+  </ol>
+</section>
+
+<!-- ========== ORBITA (PLANOS) ========== -->
+<section class="orbita" id="orbita">
+  <div class="orbita__copy">
+    <div class="mono">[ planos ]</div>
+    <h2 class="display">Escolha<br>sua <span class="serif">lua.</span></h2>
+    <p>Sete planos customizados, batizados de luas. Cada um orbita o seu negócio numa distância diferente. Atendemos empresas, agências de marketing e parceiros.</p>
+    <div class="orbita__picked" id="moonInfo" aria-live="polite"><b>Passe o cursor numa lua</b><span>ou toque nela</span></div>
+  </div>
+  <div class="orbita__system" id="orbitSystem">
+    <div class="orbita__core"><img src="assets/fernandodoc-logos/fernandodoc-simbolo-escuro.svg" alt=""><span class="mono">você</span></div>
+  </div>
+</section>
+
+<!-- ========== CULTURA (10 pillars) ========== -->
+<section class="cultura" id="cultura">
+  <div class="cultura__head">
+    <div class="mono">[ cultura · 10 pilares ]</div>
+    <h2 class="display">O que <span class="serif">não</span> negociamos.</h2>
+  </div>
+  <div class="cultura__track" id="culturaTrack">
+    <div class="pillar"><i>01</i><p>Respeito, empatia e transparência. Não abrimos mão dos nossos valores.</p></div>
+    <div class="pillar"><i>02</i><p>Diálogo para construir uma sociedade melhor, mais justa e democrática.</p></div>
+    <div class="pillar"><i>03</i><p>Desenvolver competências, habilidades — e despertar lideranças.</p></div>
+    <div class="pillar"><i>04</i><p>Acreditamos em processos, produtos e pessoas.</p></div>
+    <div class="pillar"><i>05</i><p>Seja qual for o futuro, o cuidado humano é insubstituível.</p></div>
+    <div class="pillar"><i>06</i><p>O cliente no centro do negócio. E a organização dele também.</p></div>
+    <div class="pillar"><i>07</i><p>Boas práticas, ética e transparência corporativa.</p></div>
+    <div class="pillar"><i>08</i><p>Todo o esforço concentrado no resultado que o cliente deseja.</p></div>
+    <div class="pillar"><i>09</i><p>Alternativas inteligentes, renováveis e soluções inovadoras.</p></div>
+    <div class="pillar"><i>10</i><p>Competência, profissionalismo e criatividade.</p></div>
+  </div>
+</section>
+
+<!-- ========== CONTATO ========== -->
+<section class="contato" id="contato">
+  <div class="contato__big" aria-hidden="true"><span id="bigDeg">360</span><sup>°</sup></div>
+  <div class="contato__inner">
+    <div class="mono">[ fechar o círculo ]</div>
+    <h2 class="display">Até quando o seu projeto<br>vai ficar <span class="serif strike-soft">parado</span>?</h2>
+
+    <form class="brief" id="brief" novalidate>
+      <fieldset>
+        <legend class="mono">01 · O que você precisa</legend>
+        <div class="brief__opts" id="briefOpts">
+          <label><input type="checkbox" name="s" value="Site novo"><span>Site novo</span></label>
+          <label><input type="checkbox" name="s" value="Já tenho um site"><span>Já tenho um site</span></label>
+          <label><input type="checkbox" name="s" value="Marketing digital"><span>Marketing digital</span></label>
+          <label><input type="checkbox" name="s" value="Audiovisual"><span>Audiovisual</span></label>
+          <label><input type="checkbox" name="s" value="Treinamentos"><span>Treinamentos</span></label>
+          <label><input type="checkbox" name="s" value="Tudo (all-in-one)"><span>Tudo. A volta completa.</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="brief__row">
+        <legend class="mono">02 · Quem é você</legend>
+        <input type="text" name="nome" id="fNome" placeholder="Seu nome" autocomplete="name">
+        <input type="text" name="empresa" id="fEmpresa" placeholder="Empresa (opcional)" autocomplete="organization">
+      </fieldset>
+      <div class="brief__preview mono" id="briefPreview" aria-live="polite">Olá! Quero conversar sobre…</div>
+      <button class="brief__send magnetic" type="submit" data-cursor="enviar">
+        <span>Enviar pelo WhatsApp</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+
+    <div class="contato__alt">
+      <div class="contato__links">
+        <a href="mailto:ofernandodoc@gmail.com" data-cursor="e-mail">ofernandodoc@gmail.com</a>
+        <a href="https://wa.me/5516981180180" target="_blank" rel="noopener" data-cursor="zap">(16) 98118-0180</a>
+      </div>
+      <div class="contato__social">
+        <a href="https://github.com/fernandodoc" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="ftr__word"><img src="assets/fernandodoc-logos/fernandodoc-assinatura-escuro.svg" alt="fernandodoc" width="484" height="71"></div>
+  <div class="ftr__row mono">
+    <span>© <span id="yr">2026</span> fernandodoc</span>
+    <a href="legal.html#privacidade">Privacidade</a>
+    <a href="legal.html#termos">Termos de uso</a>
+    <span class="ftr__credit">Desenhado e codado à mão. Sem template.</span>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
