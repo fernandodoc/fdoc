@@ -117,10 +117,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero__title .dot{color:var(--sig);animation:blink 1.06s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .hero__ring{position:absolute;right:calc(var(--gut) + 2vw);top:22vh;width:clamp(130px,17vw,250px);aspect-ratio:1;display:grid;place-items:center}
-.hero__ring svg{position:absolute;inset:0;animation:spin 24s linear infinite;overflow:visible}
-.hero__ring text{font-family:var(--f-mono);font-size:15.5px;letter-spacing:.18em;fill:var(--paper)}
-.hero__ring img{width:34%;filter:drop-shadow(0 0 0 transparent)}
-@keyframes spin{to{transform:rotate(360deg)}}
+.hero__ring img{width:34%}
 .hero__foot{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-top:5vh}
 .hero__lede{max-width:34ch;margin:0;font-size:clamp(1rem,1.3vw,1.2rem);color:var(--paper-2)}
 .hero__lede em{font-family:var(--f-serif);font-size:1.2em;color:var(--paper)}
